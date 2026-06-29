@@ -1,0 +1,157 @@
+{
+  "categories": [
+    { "id": "cat-1", "name": "Fashion", "icon": "👕" },
+    { "id": "cat-2", "name": "Electronic", "icon": "💻" },
+    { "id": "cat-3", "name": "Furniture", "icon": "🛋️" },
+    { "id": "cat-4", "name": "Aksesoris", "icon": "⌚" }
+  ],
+  "products": [
+    {
+      "id": 1, "categoryId": "cat-1", "title": "Green Premium Jacket",
+      "description": "Bahan kanvas tebal tahan angin, cocok untuk udara dingin.",
+      "price": 250000, "stock": 15,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Jacket"
+    },
+    {
+      "id": 2, "categoryId": "cat-1", "title": "Kemeja Putih Polos",
+      "description": "Kemeja katun ringan untuk kerja atau kasual.",
+      "price": 150000, "stock": 20,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Kemeja"
+    },
+    {
+      "id": 3, "categoryId": "cat-1", "title": "Celana Chino Slim Fit",
+      "description": "Celana panjang bahan melar, nyaman dipakai seharian.",
+      "price": 185000, "stock": 12,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Celana+Chino"
+    },
+    {
+      "id": 4, "categoryId": "cat-1", "title": "Kaos Polos Cotton Combed",
+      "description": "Kaos bahan katun 30s, sangat sejuk dan menyerap keringat.",
+      "price": 50000, "stock": 50,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Kaos"
+    },
+    {
+      "id": 5, "categoryId": "cat-1", "title": "Sepatu Sneakers Kanvas",
+      "description": "Sepatu kasual santai untuk jalan-jalan desain klasik.",
+      "price": 320000, "stock": 8,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Sneakers"
+    },
+    {
+      "id": 6, "categoryId": "cat-1", "title": "Topi Baseball Casual",
+      "description": "Topi lidah lengkung dengan strap yang bisa disesuaikan.",
+      "price": 75000, "stock": 25,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Topi"
+    },
+
+    {
+      "id": 7, "categoryId": "cat-2", "title": "Wireless Headset v5",
+      "description": "Suara jernih dengan bass mantap dan noise cancelling.",
+      "price": 750000, "stock": 5,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Headset"
+    },
+    {
+      "id": 8, "categoryId": "cat-2", "title": "Mechanical Keyboard",
+      "description": "Keyboard TKL dengan switch biru yang tactile.",
+      "price": 450000, "stock": 10,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Keyboard"
+    },
+    {
+      "id": 9, "categoryId": "cat-2", "title": "Mouse Wireless Silent",
+      "description": "Mouse tanpa suara klik, baterai awet hingga 1 tahun.",
+      "price": 120000, "stock": 30,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Mouse"
+    },
+    {
+      "id": 10, "categoryId": "cat-2", "title": "Monitor IPS 24 Inch",
+      "description": "Monitor bezel-less dengan warna akurat 99% sRGB.",
+      "price": 1800000, "stock": 4,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Monitor"
+    },
+    {
+      "id": 11, "categoryId": "cat-2", "title": "Flashdisk 64GB USB 3.0",
+      "description": "Transfer data berkecepatan tinggi, bodi metal tangguh.",
+      "price": 85000, "stock": 100,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Flashdisk"
+    },
+    {
+      "id": 12, "categoryId": "cat-2", "title": "Powerbank 10000mAh",
+      "description": "Powerbank fast charging dengan dua output port.",
+      "price": 195000, "stock": 18,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Powerbank"
+    },
+
+    {
+      "id": 13, "categoryId": "cat-3", "title": "Ergonomic Chair",
+      "description": "Nyaman untuk kerja berjam-jam, menyangga lumbar.",
+      "price": 1200000, "stock": 8,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Chair"
+    },
+    {
+      "id": 14, "categoryId": "cat-3", "title": "Meja Kerja Minimalis",
+      "description": "Meja rangka besi dengan permukaan kayu jati solid.",
+      "price": 850000, "stock": 12,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Meja+Kerja"
+    },
+    {
+      "id": 15, "categoryId": "cat-3", "title": "Rak Buku Susun",
+      "description": "Rak 5 tingkat untuk menyimpan buku dan dekorasi.",
+      "price": 350000, "stock": 20,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Rak+Buku"
+    },
+    {
+      "id": 16, "categoryId": "cat-3", "title": "Lampu Meja Belajar",
+      "description": "Lampu LED dengan 3 tingkat kecerahan yang bisa diatur.",
+      "price": 150000, "stock": 15,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Lampu+Meja"
+    },
+    {
+      "id": 17, "categoryId": "cat-3", "title": "Sofa Bed Lipat",
+      "description": "Sofa multifungsi yang bisa direbahkan menjadi kasur.",
+      "price": 2100000, "stock": 3,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Sofa+Bed"
+    },
+    {
+      "id": 18, "categoryId": "cat-3", "title": "Lemari Pakaian 2 Pintu",
+      "description": "Lemari desain modern dilengkapi cermin panjang.",
+      "price": 1500000, "stock": 5,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Lemari"
+    },
+
+    {
+      "id": 19, "categoryId": "cat-4", "title": "Jam Tangan Chrono",
+      "description": "Jam tangan pria elegan dengan tali kulit sintetis.",
+      "price": 450000, "stock": 10,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Jam+Tangan"
+    },
+    {
+      "id": 20, "categoryId": "cat-4", "title": "Kacamata Anti Radiasi",
+      "description": "Lensa pelindung sinar biru untuk menatap layar komputer.",
+      "price": 120000, "stock": 35,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Kacamata"
+    },
+    {
+      "id": 21, "categoryId": "cat-4", "title": "Dompet Kulit Asli",
+      "description": "Dompet tipis dengan banyak slot kartu, bahan kulit sapi.",
+      "price": 250000, "stock": 14,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Dompet"
+    },
+    {
+      "id": 22, "categoryId": "cat-4", "title": "Ikat Pinggang Kanvas",
+      "description": "Sabuk dengan kepala besi pengunci otomatis, praktis.",
+      "price": 65000, "stock": 40,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Sabuk"
+    },
+    {
+      "id": 23, "categoryId": "cat-4", "title": "Tas Ransel Laptop",
+      "description": "Tas dengan kompartemen laptop 15.6 inch dan tahan air.",
+      "price": 320000, "stock": 22,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Tas+Ransel"
+    },
+    {
+      "id": 24, "categoryId": "cat-4", "title": "Gelang Paracord",
+      "description": "Gelang survival rajut kokoh, cocok untuk gaya outdoor.",
+      "price": 35000, "stock": 50,
+      "image": "https://placehold.co/400x300/e2e8f0/27ae60?text=Gelang"
+    }
+  ]
+}
